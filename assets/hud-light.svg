@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" fill="none">
+  <style>
+    @keyframes dash { to { stroke-dashoffset: -120; } }
+    @keyframes sweep { 0% { transform: translateX(-180px); opacity: 0; } 20% { opacity: 0.25; } 80% { opacity: 0.25; } 100% { transform: translateX(920px); opacity: 0; } }
+    .wave { stroke-dasharray: 12 6; animation: dash 3.5s linear infinite; }
+    .scan { animation: sweep 5s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="hud-bg" x1="0" y1="0" x2="900" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F6F8FA"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="hud-glow" cx="78%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#DC2626" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hud-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D0D7DE" stroke-width="0.7" stroke-opacity="0.6"/>
+    </pattern>
+    <linearGradient id="scan-grad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#DC2626" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-hud"><rect width="900" height="300" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-hud)">
+    <rect width="900" height="300" rx="14" fill="url(#hud-bg)"/>
+    <rect width="900" height="300" fill="url(#hud-grid)"/>
+    <rect width="900" height="300" fill="url(#hud-glow)"/>
+    <rect class="scan" x="0" y="0" width="140" height="300" fill="url(#scan-grad)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="298.5" rx="13.25" stroke="#D0D7DE" stroke-width="1.5"/>
+
+  <!-- Corner HUD brackets -->
+  <path d="M20 36 V20 H36 M864 20 H880 V36 M20 264 V280 H36 M864 280 H880 V264" stroke="#DC2626" stroke-width="2"/>
+
+  <!-- Top telemetry strip -->
+  <text x="42" y="42" fill="#DC2626" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">TELEMETRY // LIVE BUILDER FEED</text>
+  <text x="858" y="42" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5">HANDLE: NAHUJA21 · ACTIVE</text>
+
+  <!-- Name + subtitle -->
+  <text x="42" y="96" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="42" font-weight="800" letter-spacing="-1">NIKHIL AHUJA</text>
+  <text x="42" y="124" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5">AI Engineer — MCP Connectors, Agentic Workflows &amp; Applied AI</text>
+
+  <!-- Animated telemetry waveform on right -->
+  <path d="M560 98 L615 98 L632 68 L652 126 L674 82 L696 106 L724 98 L758 62 L782 118 L804 92 L858 92" stroke="#DC2626" stroke-width="2.2" fill="none" class="wave"/>
+  <circle cx="858" cy="92" r="4" fill="#DC2626"/>
+
+  <!-- 4 HUD stat tiles -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <rect x="42" y="154" width="194" height="106" rx="10" fill="#FFFFFF" fill-opacity="0.9" stroke="#D0D7DE"/>
+    <text x="58" y="178" fill="#DC2626" font-size="10.5" letter-spacing="1.2">01 // CORE</text>
+    <text x="58" y="206" fill="#1F2328" font-size="15" font-weight="700">Agentic Systems</text>
+    <text x="58" y="228" fill="#57606A" font-size="11">Multi-agent orchestration</text>
+    <text x="58" y="244" fill="#57606A" font-size="11">&amp; coding workflows</text>
+
+    <rect x="248" y="154" width="194" height="106" rx="10" fill="#FFFFFF" fill-opacity="0.9" stroke="#D0D7DE"/>
+    <text x="264" y="178" fill="#DC2626" font-size="10.5" letter-spacing="1.2">02 // PROTOCOL</text>
+    <text x="264" y="206" fill="#1F2328" font-size="15" font-weight="700">MCP Connectors</text>
+    <text x="264" y="228" fill="#57606A" font-size="11">Custom servers, OAuth</text>
+    <text x="264" y="244" fill="#57606A" font-size="11">&amp; M365 / Copilot</text>
+
+    <rect x="454" y="154" width="194" height="106" rx="10" fill="#FFFFFF" fill-opacity="0.9" stroke="#D0D7DE"/>
+    <text x="470" y="178" fill="#DC2626" font-size="10.5" letter-spacing="1.2">03 // SHIP</text>
+    <text x="470" y="206" fill="#1F2328" font-size="15" font-weight="700">Applied AI</text>
+    <text x="470" y="228" fill="#57606A" font-size="11">Azure, Docker &amp;</text>
+    <text x="470" y="244" fill="#57606A" font-size="11">internal AI apps</text>
+
+    <rect x="660" y="154" width="198" height="106" rx="10" fill="#FFFFFF" fill-opacity="0.9" stroke="#D0D7DE"/>
+    <text x="676" y="178" fill="#1A7F37" font-size="10.5" letter-spacing="1.2">04 // STACK</text>
+    <text x="676" y="206" fill="#1F2328" font-size="15" font-weight="700">TS · Python</text>
+    <text x="676" y="228" fill="#57606A" font-size="11">Azure · Docker · MCP</text>
+    <text x="676" y="244" fill="#57606A" font-size="11">Swift · C++ · C#</text>
+  </g>
+</svg>
