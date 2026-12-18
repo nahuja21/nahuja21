@@ -1,0 +1,36 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-hud-dark.svg",
+    "backgroundColor": "#0D1117",
+    "foregroundColor": "#E6EDF3",
+    "strongColor": "#EF4444",
+    "weakColor": "#8B949E",
+    "radarColor": "#EF4444",
+    "growingAnimation": true,
+    "contribColors": [
+      "#21262D",
+      "#5C1A22",
+      "#8E2430",
+      "#C4333F",
+      "#EF4444"
+    ]
+  },
+  {
+    "type": "normal",
+    "fileName": "profile-hud-light.svg",
+    "backgroundColor": "#FFFFFF",
+    "foregroundColor": "#1F2328",
+    "strongColor": "#DC2626",
+    "weakColor": "#57606A",
+    "radarColor": "#DC2626",
+    "growingAnimation": true,
+    "contribColors": [
+      "#EBEDF0",
+      "#F6C6C7",
+      "#EE8B8E",
+      "#E0484E",
+      "#B91C1C"
+    ]
+  }
+]
