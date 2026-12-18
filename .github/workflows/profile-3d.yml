@@ -23,6 +23,9 @@ jobs:
           USERNAME: nahuja21
           SETTING_JSON: .github/profile-3d-settings.json
 
+      - name: Polish skyline into HUD frame
+        run: python3 scripts/polish_3d_hud.py profile-3d-contrib
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output-3d
